@@ -23,9 +23,13 @@ Students and expatriates looking for flexible stays usually depend on brokers: e
 ### UX research
 
 - Market research, card sorting, survey: whole team
+- Affinity map: Reem Mohammad
 - Empathy map: Hager Salah
 - Personas: Aliaa Essam
-- Sitemap, task flow, user flow: whole team
+- User journey map : Shrouk Tarek
+- Sitemap, task flow: whole team
+- User flow of  authentication , Renter :Shrouk Tarek
+- User flow of owner : Reem Mohammad , Aliaa Essam
 - Owner-side sections: Reem Mohammad, Aliaa Essam
 - Renter-side sections: Shrouk Tarek
 
@@ -35,11 +39,7 @@ Students and expatriates looking for flexible stays usually depend on brokers: e
 - Owner screens: Reem Mohammad, Aliaa Essam
 - Renter screens: Shrouk Tarek, Hager Salah
 
-### 🧩 My role
 
-- **UX:** sitemap, task flow and user flow, with the team.
-- **UI:** the design system for the whole app.
-- **UI:** the renter screens, with Hager.
 
 ## 🧭 Design process
 
