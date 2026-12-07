@@ -8,6 +8,21 @@ Bayat is a housing app that helps students and expatriates book suitable accommo
 
 Students and expatriates looking for flexible stays usually depend on brokers: extra cost, unclear terms, and a slow search. Bayat removes that layer by connecting owners and renters directly.
 
+## 📊 KPI
+
+Bayat's KPIs track whether the app actually removes the broker, the guesswork and the risk from a booking, for both sides.
+
+- *Broker-free bookings*: share of confirmed bookings closed directly between renter and owner in the app, with no broker commission paid.
+- *Verified listing share*: share of live listings with real photos, a clear all-in price and a verified owner identity.
+- *Time to a booking request*: median time from first search to a booking request sent.
+- *Owner response rate*: share of booking requests answered by owners, and how fast.
+- *Booking completion rate*: share of booking requests that reach a paid, confirmed booking with a contract and receipt.
+- *Fake-listing reports*: reported fake or misleading listings per 100 live listings.
+
+Two baselines come from the 17-person survey in this case study: 82.4% said listing photos do not reflect reality, and 70.6% said listings are unreliable. Verified listing share and fake-listing reports are the first two to watch.
+
+
+
 ## 👥 Team
 
 1. Shrouk Tarek El Askalany
